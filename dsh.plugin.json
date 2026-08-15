@@ -1,0 +1,11 @@
+{
+  "name": "dsh-desktop",
+  "description": "OS-level desktop control: OCR locate, click, type, key combos",
+  "version": "1.0.0",
+  "entry": {
+    "name": "dsh-desktop",
+    "inject": [
+      "tools"
+    ]
+  }
+}
